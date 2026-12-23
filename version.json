@@ -1,7 +1,7 @@
 {
   "version": "1.0.4",
   "build": 5,
-  "url": "https://github.com",
+  "url": "https://github.com/gikboks01-alt/snow-mechanic-updates",
   "changelog": "• Гарантированное отключение Zapret при выходе из клиента\n• Кнопка быстрого включения/выключения Zapret на главном экране\n• Добавлен автозапуск Zapret при старте приложения в настройках\n• Усилена защита от утечек DNS при работе через VPN",
   "mandatory": false
 }
