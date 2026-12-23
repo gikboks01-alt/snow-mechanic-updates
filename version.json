@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
   "build": 8,
-  "url": "https://github.com/gikboks01-alt/snow-mechanic-updates/releases/download/v1.0.6/SnowMechanic_Setup_1.1.0.exe",
+  "url": "https://github.com/gikboks01-alt/snow-mechanic-updates/releases/download/v1.1.0/SnowMechanic_Setup_1.1.0.exe",
   "changelog": "• Полный редизайн интерфейса в фирменном стиле Dark Glassmorphism с неоново-изумрудными акцентами\n• Новая правая панель подключения с объёмным голографическим щитом, таймером сессии и полукруглым спидометром\n• Обновлённая навигация с индикатором активности ядра (CORE ACTIVE) и карточкой HWID устройства\n• Улучшена читаемость карточек серверов, пинга и статистики трафика",
   "mandatory": false
 }
