@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
-  "build": 10,
-  "url": "https://github.com/gikboks01-alt/snow-mechanic-updates/releases/download/v1.1.2/SnowMechanic_Setup_1.1.2.exe",
+  "version": "1.1.3",
+  "build": 11,
+  "url": "https://github.com/gikboks01-alt/snow-mechanic-updates/releases/download/v1.1.2/SnowMechanic_Setup_1.1.3.exe",
   "changelog": "• Добавлены сезонные и праздничные темы оформления (Зима, Весна, Лето, Осень, Новый год, Хэллоуин)\n• Добавлен автоматический режим смены темы по календарю и времени суток (День / Ночь)\n• Голографический щит, акценты и спидометр теперь адаптируются под выбранную палитру без лишней нагрузки на процессор",
   "mandatory": false
 }
